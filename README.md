@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td align="center" width="26%">
-      <img src="https://github.com/TheFormidable/TheFormidable/blob/a20a541dc4d89230bbdd2ddca730346a92fb5fc0/images.png" width="190" alt="Dottore profile artwork">
+      <img src="https://github.com/TheFormidable/TheFormidable/blob/347ee57adf5fc5c85e85415d0b9692503ccc2595/images.png" width="190" alt="Dottore profile artwork">
     </td>
     <td align="center" width="48%">
       <h1>TheFormidable</h1>
@@ -14,7 +14,7 @@
       <a href="https://github.com/TheFormidable/xnu-nvg"><img src="https://img.shields.io/badge/CURRENT%20FOCUS-xnu--nvg-123b3a?style=flat-square&amp;labelColor=0b1118" alt="Current exploration"></a>
     </td>
     <td align="center" width="26%">
-      <img src="https://github.com/TheFormidable/TheFormidable/blob/3558a0c41b1820e8c37d5d34222d5c0a6c79804f/light-shun-pv-dottore-official-genshin.webp" width="145" alt="Dottore artwork">
+      <img src="https://github.com/TheFormidable/TheFormidable/blob/347ee57adf5fc5c85e85415d0b9692503ccc2595/light-shun-pv-dottore-official-genshin.webp" width="145" alt="Dottore artwork">
       <br><sub>Curiosity · Experiments · Possibilities</sub>
     </td>
   </tr>
