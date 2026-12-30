@@ -8,7 +8,7 @@
     <td align="center" width="48%">
       <h1>TheFormidable</h1>
       <h3>Some ideas are too interesting not to try. Curiosity asks, code explores, hardware answers.</h3>
-      <em>Yeah, I use AI. Are you still living in the Stone Age?.</em>
+      <em>Yeah, I use AI. Are you still coding on Paper?.</em>
       <br><br>
       <a href="https://github.com/TheFormidable?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-explore-17283d?style=flat-square&amp;labelColor=0b1118" alt="Repositories"></a>
       <a href="https://github.com/TheFormidable/xnu-nvg"><img src="https://img.shields.io/badge/CURRENT%20FOCUS-xnu--nvg-123b3a?style=flat-square&amp;labelColor=0b1118" alt="Current exploration"></a>
